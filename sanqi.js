@@ -30,7 +30,7 @@ function main(config) {
   }
   config['proxies'].push({
     name: 'Bilibili-Webpage',
-    server: '10.23.4.59',
+    server: '10.23.4.37',
     port: 8080,
     type: "http"
   })
