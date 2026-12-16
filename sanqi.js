@@ -20,6 +20,7 @@ const customRules = [
 // Bilibili 代理组
 const bilibiliProxyGroup = {
   name: "BiliBili",
+  url: "https://git.bilibili.co/",
   type: "select",
   proxies: ["Bilibili-Webpage", "DIRECT"],
 };
